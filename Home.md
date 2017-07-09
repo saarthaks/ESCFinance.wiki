@@ -1,1 +1,28 @@
 Welcome to the ESCFinance wiki!
+
+## Layout
+The page structure for this website is as follows:
+```
+\ Home Page
+\ Funding Resources
+  \ ESC Cosponsorship Form
+  \ Resource Library Form
+\ F@CU
+  \ 2017-2018 Allocation Results
+\ JCCC
+  \ Constitution
+  \ JCCC Application
+  \ 2017-2018 JCCC Results
+  \ JCCC Admin Console
+\ CIF
+  \ CIF Application
+  \ 2017-2018 CIF Results
+\ ESC Project Grants
+  \ Past Projects
+  \ Current Projects
+  \ Small-Scale Project Application
+  \ Large-Scale Project Application
+  \ Projects Hub
+  \ PG Admin Console
+\ Login
+```

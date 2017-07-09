@@ -1,7 +1,7 @@
 Welcome to the ESCFinance wiki!
 
 ## Layout
-The page structure for this website is as follows:
+The page structure for this website is as follows, and details for each page can be found in the associated wiki page.
 ```
 \ Home Page
 \ Funding Resources

@@ -1,4 +1,4 @@
-Welcome to the ESCFinance wiki!
+Welcome to the ESCFinance wiki! This has general tips, advice, and feature requests for each of the webpages on the site.
 
 ## Layout
 The page structure for this website is as follows, and details for each page can be found in the associated wiki page.

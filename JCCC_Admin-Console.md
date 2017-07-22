@@ -5,5 +5,7 @@ Goals:
 * Choose from several different options:
 * Reject for reasons X, Y, Z
 * Cancelled by student group
+* Request more information
+  - Have a concrete options for things we are waiting on
 * Accept conditionally
 * Accept full amount

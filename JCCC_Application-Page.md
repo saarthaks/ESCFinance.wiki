@@ -1,3 +1,4 @@
-Embed the JCCC Application here
-
-Could be done either as a Google Form, or as a native form which sends an email to the proper person.
+Native JCCC form:
+* emails application summary to proper admin
+* appends pending application to JCCC/results page
+* view remaining balance

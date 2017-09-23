@@ -15,7 +15,7 @@ $ meteor build --directory ../build_tmp/ --architecture os.linux.x86_64
 
 2) Remove old build files 
 ```
-$ cd ../build
+$ cd ../build/bundle
 $ rm README
 $ rm main.js
 $ rm -rf programs

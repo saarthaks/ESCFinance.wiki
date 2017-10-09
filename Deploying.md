@@ -20,6 +20,7 @@ $ rm README
 $ rm main.js
 $ rm -rf programs
 $ rm -rf server
+$ rm package.json
 $ rm star.json
 ```
 3) Copy new build files

@@ -28,3 +28,7 @@
  - input field for updated cost
  - finish button
 3. Contact team(s) (as BCC)
+4. Account Settings
+ - Edit email
+ - Edit username
+ - Edit password

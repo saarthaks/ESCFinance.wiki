@@ -7,8 +7,6 @@
 ## Team must be able to:
 1. View budget
 2. Edit budget
- - Log changes
- - Email admin (notification, not approval)
 3. Request parts
  - must be items from budget
  - link to shared content

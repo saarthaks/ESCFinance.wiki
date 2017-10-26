@@ -27,8 +27,10 @@
  - input field for tracking info
  - input field for updated cost
  - finish button
-3. Contact team(s) (as BCC)
-4. Account Settings
+3. View team budgets
+ - Read-only
+4. Contact team(s) (as BCC)
+5. Account Settings
  - Edit email
  - Edit username
  - Edit password
